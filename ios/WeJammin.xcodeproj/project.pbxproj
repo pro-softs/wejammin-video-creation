@@ -1,0 +1,1044 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00E356F31AD99517003FC87E /* WeJamminTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* WeJamminTests.m */; };
+		117185C05B0EF52465E2C644 /* libPods-WeJammin-WeJamminTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F55F6E2D5C76FB07EBF3FD78 /* libPods-WeJammin-WeJamminTests.a */; };
+		13B07FBC1A68108700A75B9A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		2480BC46A2BFC95E80219317 /* libPods-WeJammin.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 51A1228419E3C08A75EF99AE /* libPods-WeJammin.a */; };
+		39365845D4424ED7ACACE84D /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3320481DBB654CD9AE891C6B /* Poppins-SemiBold.ttf */; };
+		399807DE751F4BECB9C02D9A /* Montserrat-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0B7DA708E37C4BF496BC61BB /* Montserrat-ExtraBold.ttf */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8B9A1732A5564BA18A9E515C /* Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F929EBA43413458EA21476AB /* Poppins-Regular.ttf */; };
+		8D2A21A42B75E5280048E4B2 /* fonts in Resources */ = {isa = PBXBuildFile; fileRef = 8DDD52F42B75241400B52DFE /* fonts */; };
+		8D2A21A52B75E5280048E4B2 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 8DDD52F32B75241400B52DFE /* icons */; };
+		8D2A21A62B75E5280048E4B2 /* images in Resources */ = {isa = PBXBuildFile; fileRef = 8DDD52F22B75241400B52DFE /* images */; };
+		8D51DD502B78E0B900AB665A /* NativeLib.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 8D51DD4F2B78E0B900AB665A /* NativeLib.cpp */; };
+		8DB542AD29FFC09800A2E4FF /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8DB542AC29FFC09800A2E4FF /* Accelerate.framework */; };
+		8DB542AF29FFC0A200A2E4FF /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8DB542AE29FFC0A200A2E4FF /* AudioToolbox.framework */; };
+		8DB542B129FFC0A800A2E4FF /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8DB542B029FFC0A800A2E4FF /* AVFoundation.framework */; };
+		8DB542B329FFC0B200A2E4FF /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8DB542B229FFC0B200A2E4FF /* CoreAudio.framework */; };
+		8DB542B529FFC0BA00A2E4FF /* CoreMIDI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8DB542B429FFC0BA00A2E4FF /* CoreMIDI.framework */; };
+		8DB542BE29FFDDBD00A2E4FF /* WejamminAudio.mm in Sources */ = {isa = PBXBuildFile; fileRef = 8DB542BD29FFDDBD00A2E4FF /* WejamminAudio.mm */; };
+		8DCB7EA92B7A12D900D8BE2E /* libDemoAudioProject.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 8DCB7EA82B7A12D900D8BE2E /* libDemoAudioProject.a */; };
+		BD6FC671CECF4098AF5A0B09 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 76E040F4BB414AEB96DA603A /* Montserrat-SemiBold.ttf */; };
+		C2AE8A04838B43058B9568D1 /* Poppins-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F418934917AC4995B3C83A53 /* Poppins-ExtraBold.ttf */; };
+		D157F47A93C541E5AF33EF14 /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 99F5F0BE24464D658FF74F23 /* Montserrat-Regular.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		00E356F41AD99517003FC87E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 13B07F861A680F5B00A75B9A;
+			remoteInfo = WeJammin;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E356EE1AD99517003FC87E /* WeJamminTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeJamminTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00E356F21AD99517003FC87E /* WeJamminTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WeJamminTests.m; sourceTree = "<group>"; };
+		0B7DA708E37C4BF496BC61BB /* Montserrat-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraBold.ttf"; path = "../src/assets/fonts/Montserrat/Montserrat-ExtraBold.ttf"; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* WeJammin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeJammin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = WeJammin/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = AppDelegate.m; path = WeJammin/AppDelegate.m; sourceTree = "<group>"; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = WeJammin/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = WeJammin/Info.plist; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = WeJammin/main.m; sourceTree = "<group>"; };
+		251D8659FC477BDF82C33383 /* Pods-WeJammin-WeJamminTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WeJammin-WeJamminTests.debug.xcconfig"; path = "Target Support Files/Pods-WeJammin-WeJamminTests/Pods-WeJammin-WeJamminTests.debug.xcconfig"; sourceTree = "<group>"; };
+		3320481DBB654CD9AE891C6B /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-SemiBold.ttf"; path = "../src/assets/fonts/Poppins/Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
+		51A1228419E3C08A75EF99AE /* libPods-WeJammin.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-WeJammin.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		76E040F4BB414AEB96DA603A /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBold.ttf"; path = "../src/assets/fonts/Montserrat/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = WeJammin/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		8D51DD322B78DEE600AB665A /* NativeLib.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = NativeLib.hpp; sourceTree = "<group>"; };
+		8D51DD4E2B78DF1300AB665A /* DemoAudioEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = DemoAudioEngine.h; path = ../../../../DemoAudioEngine/Source/DemoAudioEngine.h; sourceTree = "<group>"; };
+		8D51DD4F2B78E0B900AB665A /* NativeLib.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = NativeLib.cpp; sourceTree = "<group>"; };
+		8D881C8C29F994AF008DA737 /* WejamminAudio.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WejamminAudio.h; sourceTree = "<group>"; };
+		8DA078872B74C7A500CFE544 /* libDemoAudioEngine.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libDemoAudioEngine.a; path = ../DemoAudioEngine/Builds/iOS/build/Debug/libDemoAudioEngine.a; sourceTree = "<group>"; };
+		8DB542AC29FFC09800A2E4FF /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		8DB542AE29FFC0A200A2E4FF /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		8DB542B029FFC0A800A2E4FF /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		8DB542B229FFC0B200A2E4FF /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		8DB542B429FFC0BA00A2E4FF /* CoreMIDI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMIDI.framework; path = System/Library/Frameworks/CoreMIDI.framework; sourceTree = SDKROOT; };
+		8DB542BD29FFDDBD00A2E4FF /* WejamminAudio.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = WejamminAudio.mm; sourceTree = "<group>"; };
+		8DCB7E852B79D14200D8BE2E /* MasterChain.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = MasterChain.h; path = ../../../../DemoAudioEngine/Source/MasterChain.h; sourceTree = "<group>"; };
+		8DCB7E862B79D14200D8BE2E /* AudioRecorder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = AudioRecorder.h; path = ../../../../DemoAudioEngine/Source/AudioRecorder.h; sourceTree = "<group>"; };
+		8DCB7E872B79D14200D8BE2E /* WeJamminProcessor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = WeJamminProcessor.h; path = ../../../../DemoAudioEngine/Source/WeJamminProcessor.h; sourceTree = "<group>"; };
+		8DCB7E882B79D14300D8BE2E /* Metronome.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = Metronome.h; path = ../../../../DemoAudioEngine/Source/Metronome.h; sourceTree = "<group>"; };
+		8DCB7E892B79D14300D8BE2E /* AudioLatencyDemo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = AudioLatencyDemo.h; path = ../../../../DemoAudioEngine/Source/AudioLatencyDemo.h; sourceTree = "<group>"; };
+		8DCB7E8B2B79D16300D8BE2E /* Reverb.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = Reverb.h; path = ../../../../../DemoAudioEngine/Source/dsp/Reverb.h; sourceTree = "<group>"; };
+		8DCB7E8D2B79D17800D8BE2E /* SmoothingFilter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SmoothingFilter.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/SmoothingFilter.h; sourceTree = "<group>"; };
+		8DCB7E8E2B79D17800D8BE2E /* DelayLine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = DelayLine.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/DelayLine.h; sourceTree = "<group>"; };
+		8DCB7E8F2B79D17800D8BE2E /* CodebaseAlphaFx.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CodebaseAlphaFx.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/CodebaseAlphaFx.h; sourceTree = "<group>"; };
+		8DCB7E902B79D17800D8BE2E /* Identifiers.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = Identifiers.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/Identifiers.h; sourceTree = "<group>"; };
+		8DCB7E912B79D17800D8BE2E /* CrestFactor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = CrestFactor.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/CrestFactor.h; sourceTree = "<group>"; };
+		8DCB7E922B79D17800D8BE2E /* Delay.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = Delay.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/Delay.h; sourceTree = "<group>"; };
+		8DCB7E932B79D17800D8BE2E /* LevelEnvelopeFollower.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LevelEnvelopeFollower.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/LevelEnvelopeFollower.h; sourceTree = "<group>"; };
+		8DCB7E942B79D17800D8BE2E /* LookAhead.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LookAhead.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/LookAhead.h; sourceTree = "<group>"; };
+		8DCB7E952B79D17800D8BE2E /* StateVariableFilter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = StateVariableFilter.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/StateVariableFilter.h; sourceTree = "<group>"; };
+		8DCB7E962B79D17800D8BE2E /* LevelDetector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LevelDetector.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/LevelDetector.h; sourceTree = "<group>"; };
+		8DCB7E972B79D17800D8BE2E /* GainComputer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = GainComputer.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/GainComputer.h; sourceTree = "<group>"; };
+		8DCB7E982B79D17800D8BE2E /* Compressor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = Compressor.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/Compressor.h; sourceTree = "<group>"; };
+		8DCB7E992B79D17800D8BE2E /* EnvelopeFollower.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = EnvelopeFollower.h; path = ../../../../../../DemoAudioEngine/Source/dsp/include/EnvelopeFollower.h; sourceTree = "<group>"; };
+		8DCB7E9B2B79D19800D8BE2E /* SequenceAudioSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SequenceAudioSource.h; path = ../../../../../DemoAudioEngine/Source/Mixer/SequenceAudioSource.h; sourceTree = "<group>"; };
+		8DCB7E9C2B79D19800D8BE2E /* PositionableResamplingAudioSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = PositionableResamplingAudioSource.h; path = ../../../../../DemoAudioEngine/Source/Mixer/PositionableResamplingAudioSource.h; sourceTree = "<group>"; };
+		8DCB7E9E2B79D1BF00D8BE2E /* SamplePlayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SamplePlayer.h; path = ../../../../../DemoAudioEngine/Source/SampleVoicePlayer/SamplePlayer.h; sourceTree = "<group>"; };
+		8DCB7E9F2B79D1BF00D8BE2E /* SampleVoicePlayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SampleVoicePlayer.h; path = ../../../../../DemoAudioEngine/Source/SampleVoicePlayer/SampleVoicePlayer.h; sourceTree = "<group>"; };
+		8DCB7EA22B79D1E000D8BE2E /* SIMDMath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SIMDMath.h; path = ../../../../../../DemoAudioEngine/Source/util/include/SIMDMath.h; sourceTree = "<group>"; };
+		8DCB7EA32B79D1E000D8BE2E /* Constants.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = Constants.h; path = ../../../../../../DemoAudioEngine/Source/util/include/Constants.h; sourceTree = "<group>"; };
+		8DCB7EA62B7A022A00D8BE2E /* AppConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = AppConfig.h; path = ../../../../DemoAudioEngine/JuceLibraryCode/AppConfig.h; sourceTree = "<group>"; };
+		8DCB7EA72B7A022A00D8BE2E /* JuceHeader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = JuceHeader.h; path = ../../../../DemoAudioEngine/JuceLibraryCode/JuceHeader.h; sourceTree = "<group>"; };
+		8DCB7EA82B7A12D900D8BE2E /* libDemoAudioProject.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libDemoAudioProject.a; path = ../../../../DemoAudioEngine/Builds/iOS/build/Debug/libDemoAudioProject.a; sourceTree = "<group>"; };
+		8DDD52F22B75241400B52DFE /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; name = images; path = ../src/assets/images; sourceTree = "<group>"; };
+		8DDD52F32B75241400B52DFE /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = ../src/assets/icons; sourceTree = "<group>"; };
+		8DDD52F42B75241400B52DFE /* fonts */ = {isa = PBXFileReference; lastKnownFileType = folder; name = fonts; path = ../src/assets/fonts; sourceTree = "<group>"; };
+		99F5F0BE24464D658FF74F23 /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Regular.ttf"; path = "../src/assets/fonts/Montserrat/Montserrat-Regular.ttf"; sourceTree = "<group>"; };
+		D222F335FD0309D526BA0C84 /* Pods-WeJammin.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WeJammin.debug.xcconfig"; path = "Target Support Files/Pods-WeJammin/Pods-WeJammin.debug.xcconfig"; sourceTree = "<group>"; };
+		D381AAB41EBC457EEBDE9335 /* Pods-WeJammin.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WeJammin.release.xcconfig"; path = "Target Support Files/Pods-WeJammin/Pods-WeJammin.release.xcconfig"; sourceTree = "<group>"; };
+		E1765313E362E66BF1234373 /* Pods-WeJammin-WeJamminTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WeJammin-WeJamminTests.release.xcconfig"; path = "Target Support Files/Pods-WeJammin-WeJamminTests/Pods-WeJammin-WeJamminTests.release.xcconfig"; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F418934917AC4995B3C83A53 /* Poppins-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraBold.ttf"; path = "../src/assets/fonts/Poppins/Poppins-ExtraBold.ttf"; sourceTree = "<group>"; };
+		F55F6E2D5C76FB07EBF3FD78 /* libPods-WeJammin-WeJamminTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-WeJammin-WeJamminTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F929EBA43413458EA21476AB /* Poppins-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Regular.ttf"; path = "../src/assets/fonts/Poppins/Poppins-Regular.ttf"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00E356EB1AD99517003FC87E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				117185C05B0EF52465E2C644 /* libPods-WeJammin-WeJamminTests.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DCB7EA92B7A12D900D8BE2E /* libDemoAudioProject.a in Frameworks */,
+				8DB542B529FFC0BA00A2E4FF /* CoreMIDI.framework in Frameworks */,
+				8DB542B329FFC0B200A2E4FF /* CoreAudio.framework in Frameworks */,
+				8DB542AD29FFC09800A2E4FF /* Accelerate.framework in Frameworks */,
+				8DB542B129FFC0A800A2E4FF /* AVFoundation.framework in Frameworks */,
+				8DB542AF29FFC0A200A2E4FF /* AudioToolbox.framework in Frameworks */,
+				2480BC46A2BFC95E80219317 /* libPods-WeJammin.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00E356EF1AD99517003FC87E /* WeJamminTests */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F21AD99517003FC87E /* WeJamminTests.m */,
+				00E356F01AD99517003FC87E /* Supporting Files */,
+			);
+			path = WeJamminTests;
+			sourceTree = "<group>";
+		};
+		00E356F01AD99517003FC87E /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F11AD99517003FC87E /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		02B6661D93FF492C84911F15 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0B7DA708E37C4BF496BC61BB /* Montserrat-ExtraBold.ttf */,
+				99F5F0BE24464D658FF74F23 /* Montserrat-Regular.ttf */,
+				76E040F4BB414AEB96DA603A /* Montserrat-SemiBold.ttf */,
+				F418934917AC4995B3C83A53 /* Poppins-ExtraBold.ttf */,
+				F929EBA43413458EA21476AB /* Poppins-Regular.ttf */,
+				3320481DBB654CD9AE891C6B /* Poppins-SemiBold.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* WeJammin */ = {
+			isa = PBXGroup;
+			children = (
+				8D3D34AD2B7636BA00D9438E /* Native */,
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.m */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB71A68108700A75B9A /* main.m */,
+				8D881C8C29F994AF008DA737 /* WejamminAudio.h */,
+				8DB542BD29FFDDBD00A2E4FF /* WejamminAudio.mm */,
+			);
+			name = WeJammin;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8DA078872B74C7A500CFE544 /* libDemoAudioEngine.a */,
+				8DA078862B74C70D00CFE544 /* Debug */,
+				8DB542B429FFC0BA00A2E4FF /* CoreMIDI.framework */,
+				8DB542B229FFC0B200A2E4FF /* CoreAudio.framework */,
+				8DB542B029FFC0A800A2E4FF /* AVFoundation.framework */,
+				8DB542AE29FFC0A200A2E4FF /* AudioToolbox.framework */,
+				8DB542AC29FFC09800A2E4FF /* Accelerate.framework */,
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				51A1228419E3C08A75EF99AE /* libPods-WeJammin.a */,
+				F55F6E2D5C76FB07EBF3FD78 /* libPods-WeJammin-WeJamminTests.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				8DDD52F42B75241400B52DFE /* fonts */,
+				8DDD52F32B75241400B52DFE /* icons */,
+				8DDD52F22B75241400B52DFE /* images */,
+				13B07FAE1A68108700A75B9A /* WeJammin */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				00E356EF1AD99517003FC87E /* WeJamminTests */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				02B6661D93FF492C84911F15 /* Resources */,
+				8B82D9892B24E0788AB1BC1A /* Pods */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* WeJammin.app */,
+				00E356EE1AD99517003FC87E /* WeJamminTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8B82D9892B24E0788AB1BC1A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D222F335FD0309D526BA0C84 /* Pods-WeJammin.debug.xcconfig */,
+				D381AAB41EBC457EEBDE9335 /* Pods-WeJammin.release.xcconfig */,
+				251D8659FC477BDF82C33383 /* Pods-WeJammin-WeJamminTests.debug.xcconfig */,
+				E1765313E362E66BF1234373 /* Pods-WeJammin-WeJamminTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		8D3D34AD2B7636BA00D9438E /* Native */ = {
+			isa = PBXGroup;
+			children = (
+				8D51DD132B78DEA200AB665A /* Cpp */,
+			);
+			path = Native;
+			sourceTree = "<group>";
+		};
+		8D51DD132B78DEA200AB665A /* Cpp */ = {
+			isa = PBXGroup;
+			children = (
+				8D51DD142B78DEE600AB665A /* Juce */,
+				8D51DD322B78DEE600AB665A /* NativeLib.hpp */,
+				8D51DD4F2B78E0B900AB665A /* NativeLib.cpp */,
+			);
+			path = Cpp;
+			sourceTree = "<group>";
+		};
+		8D51DD142B78DEE600AB665A /* Juce */ = {
+			isa = PBXGroup;
+			children = (
+				8DCB7EA82B7A12D900D8BE2E /* libDemoAudioProject.a */,
+				8DCB7EA02B79D1C800D8BE2E /* util */,
+				8DCB7E9D2B79D1A700D8BE2E /* SampleVoicePlayer */,
+				8DCB7E9A2B79D18400D8BE2E /* Mixer */,
+				8DCB7E8A2B79D15100D8BE2E /* dsp */,
+				8DCB7E892B79D14300D8BE2E /* AudioLatencyDemo.h */,
+				8DCB7E862B79D14200D8BE2E /* AudioRecorder.h */,
+				8DCB7E852B79D14200D8BE2E /* MasterChain.h */,
+				8DCB7E882B79D14300D8BE2E /* Metronome.h */,
+				8DCB7EA62B7A022A00D8BE2E /* AppConfig.h */,
+				8DCB7EA72B7A022A00D8BE2E /* JuceHeader.h */,
+				8DCB7E872B79D14200D8BE2E /* WeJamminProcessor.h */,
+				8D51DD4E2B78DF1300AB665A /* DemoAudioEngine.h */,
+			);
+			path = Juce;
+			sourceTree = "<group>";
+		};
+		8DA078862B74C70D00CFE544 /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Debug;
+			path = ../DemoAudioEngine/Builds/iOS/build/Debug;
+			sourceTree = "<group>";
+		};
+		8DCB7E8A2B79D15100D8BE2E /* dsp */ = {
+			isa = PBXGroup;
+			children = (
+				8DCB7E8C2B79D16600D8BE2E /* include */,
+				8DCB7E8B2B79D16300D8BE2E /* Reverb.h */,
+			);
+			path = dsp;
+			sourceTree = "<group>";
+		};
+		8DCB7E8C2B79D16600D8BE2E /* include */ = {
+			isa = PBXGroup;
+			children = (
+				8DCB7E8F2B79D17800D8BE2E /* CodebaseAlphaFx.h */,
+				8DCB7E982B79D17800D8BE2E /* Compressor.h */,
+				8DCB7E912B79D17800D8BE2E /* CrestFactor.h */,
+				8DCB7E922B79D17800D8BE2E /* Delay.h */,
+				8DCB7E8E2B79D17800D8BE2E /* DelayLine.h */,
+				8DCB7E992B79D17800D8BE2E /* EnvelopeFollower.h */,
+				8DCB7E972B79D17800D8BE2E /* GainComputer.h */,
+				8DCB7E902B79D17800D8BE2E /* Identifiers.h */,
+				8DCB7E962B79D17800D8BE2E /* LevelDetector.h */,
+				8DCB7E932B79D17800D8BE2E /* LevelEnvelopeFollower.h */,
+				8DCB7E942B79D17800D8BE2E /* LookAhead.h */,
+				8DCB7E8D2B79D17800D8BE2E /* SmoothingFilter.h */,
+				8DCB7E952B79D17800D8BE2E /* StateVariableFilter.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		8DCB7E9A2B79D18400D8BE2E /* Mixer */ = {
+			isa = PBXGroup;
+			children = (
+				8DCB7E9C2B79D19800D8BE2E /* PositionableResamplingAudioSource.h */,
+				8DCB7E9B2B79D19800D8BE2E /* SequenceAudioSource.h */,
+			);
+			path = Mixer;
+			sourceTree = "<group>";
+		};
+		8DCB7E9D2B79D1A700D8BE2E /* SampleVoicePlayer */ = {
+			isa = PBXGroup;
+			children = (
+				8DCB7E9E2B79D1BF00D8BE2E /* SamplePlayer.h */,
+				8DCB7E9F2B79D1BF00D8BE2E /* SampleVoicePlayer.h */,
+			);
+			path = SampleVoicePlayer;
+			sourceTree = "<group>";
+		};
+		8DCB7EA02B79D1C800D8BE2E /* util */ = {
+			isa = PBXGroup;
+			children = (
+				8DCB7EA12B79D1D600D8BE2E /* include */,
+			);
+			path = util;
+			sourceTree = "<group>";
+		};
+		8DCB7EA12B79D1D600D8BE2E /* include */ = {
+			isa = PBXGroup;
+			children = (
+				8DCB7EA32B79D1E000D8BE2E /* Constants.h */,
+				8DCB7EA22B79D1E000D8BE2E /* SIMDMath.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00E356ED1AD99517003FC87E /* WeJamminTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "WeJamminTests" */;
+			buildPhases = (
+				DC9ECC78AADDA12B96AF7270 /* [CP] Check Pods Manifest.lock */,
+				00E356EA1AD99517003FC87E /* Sources */,
+				00E356EB1AD99517003FC87E /* Frameworks */,
+				00E356EC1AD99517003FC87E /* Resources */,
+				FF614E394436E3670473D74E /* [CP] Embed Pods Frameworks */,
+				81E045A4DC7FE05A412AF1D1 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00E356F51AD99517003FC87E /* PBXTargetDependency */,
+			);
+			name = WeJamminTests;
+			productName = WeJamminTests;
+			productReference = 00E356EE1AD99517003FC87E /* WeJamminTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		13B07F861A680F5B00A75B9A /* WeJammin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "WeJammin" */;
+			buildPhases = (
+				EBAFA8990C303BA993F86194 /* [CP] Check Pods Manifest.lock */,
+				FD10A7F022414F080027D42C /* Start Packager */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				D2A303EA9D5A024180673CF7 /* [CP] Embed Pods Frameworks */,
+				7417709B935F638624E1120E /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WeJammin;
+			productName = WeJammin;
+			productReference = 13B07F961A680F5B00A75B9A /* WeJammin.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1210;
+				TargetAttributes = {
+					00E356ED1AD99517003FC87E = {
+						CreatedOnToolsVersion = 6.2;
+						TestTargetID = 13B07F861A680F5B00A75B9A;
+					};
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1430;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "WeJammin" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* WeJammin */,
+				00E356ED1AD99517003FC87E /* WeJamminTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00E356EC1AD99517003FC87E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D2A21A42B75E5280048E4B2 /* fonts in Resources */,
+				8D2A21A52B75E5280048E4B2 /* icons in Resources */,
+				8D2A21A62B75E5280048E4B2 /* images in Resources */,
+				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				399807DE751F4BECB9C02D9A /* Montserrat-ExtraBold.ttf in Resources */,
+				D157F47A93C541E5AF33EF14 /* Montserrat-Regular.ttf in Resources */,
+				BD6FC671CECF4098AF5A0B09 /* Montserrat-SemiBold.ttf in Resources */,
+				C2AE8A04838B43058B9568D1 /* Poppins-ExtraBold.ttf in Resources */,
+				8B9A1732A5564BA18A9E515C /* Poppins-Regular.ttf in Resources */,
+				39365845D4424ED7ACACE84D /* Poppins-SemiBold.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		7417709B935F638624E1120E /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WeJammin/Pods-WeJammin-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WeJammin/Pods-WeJammin-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-WeJammin/Pods-WeJammin-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		81E045A4DC7FE05A412AF1D1 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WeJammin-WeJamminTests/Pods-WeJammin-WeJamminTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WeJammin-WeJamminTests/Pods-WeJammin-WeJamminTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-WeJammin-WeJamminTests/Pods-WeJammin-WeJamminTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D2A303EA9D5A024180673CF7 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WeJammin/Pods-WeJammin-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WeJammin/Pods-WeJammin-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-WeJammin/Pods-WeJammin-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DC9ECC78AADDA12B96AF7270 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-WeJammin-WeJamminTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		EBAFA8990C303BA993F86194 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-WeJammin-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FD10A7F022414F080027D42C /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		FF614E394436E3670473D74E /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WeJammin-WeJamminTests/Pods-WeJammin-WeJamminTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WeJammin-WeJamminTests/Pods-WeJammin-WeJamminTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-WeJammin-WeJamminTests/Pods-WeJammin-WeJamminTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00E356EA1AD99517003FC87E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00E356F31AD99517003FC87E /* WeJamminTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DB542BE29FFDDBD00A2E4FF /* WejamminAudio.mm in Sources */,
+				13B07FBC1A68108700A75B9A /* AppDelegate.m in Sources */,
+				13B07FC11A68108700A75B9A /* main.m in Sources */,
+				8D51DD502B78E0B900AB665A /* NativeLib.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00E356F51AD99517003FC87E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 13B07F861A680F5B00A75B9A /* WeJammin */;
+			targetProxy = 00E356F41AD99517003FC87E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00E356F61AD99517003FC87E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 251D8659FC477BDF82C33383 /* Pods-WeJammin-WeJamminTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = WeJamminTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeJammin.app/WeJammin";
+			};
+			name = Debug;
+		};
+		00E356F71AD99517003FC87E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E1765313E362E66BF1234373 /* Pods-WeJammin-WeJamminTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COPY_PHASE_STRIP = NO;
+				INFOPLIST_FILE = WeJamminTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeJammin.app/WeJammin";
+			};
+			name = Release;
+		};
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D222F335FD0309D526BA0C84 /* Pods-WeJammin.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"COCOAPODS=1",
+					"FB_SONARKIT_ENABLED=1",
+					"NDEBUG=1",
+					"_NDEBUG=1",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"${PODS_ROOT}/Headers/Public\"",
+					"\"${PODS_ROOT}/Headers/Public/BVLinearGradient\"",
+					"\"${PODS_ROOT}/Headers/Public/CocoaAsyncSocket\"",
+					"\"${PODS_ROOT}/Headers/Public/DoubleConversion\"",
+					"\"${PODS_ROOT}/Headers/Public/FBLazyVector\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper-Fmt\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper-Folly\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper-PeerTalk\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper-RSocket\"",
+					"\"${PODS_ROOT}/Headers/Public/FlipperKit\"",
+					"\"${PODS_ROOT}/Headers/Public/RCT-Folly\"",
+					"\"${PODS_ROOT}/Headers/Public/RCTRequired\"",
+					"\"${PODS_ROOT}/Headers/Public/RCTTypeSafety\"",
+					"\"${PODS_ROOT}/Headers/Public/RNCAsyncStorage\"",
+					"\"${PODS_ROOT}/Headers/Public/RNSVG\"",
+					"\"${PODS_ROOT}/Headers/Public/RNScreens\"",
+					"\"${PODS_ROOT}/Headers/Public/RNVectorIcons\"",
+					"\"${PODS_ROOT}/Headers/Public/React-Codegen\"",
+					"\"${PODS_ROOT}/Headers/Public/React-Core\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTAnimation\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTBlob\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTText\"",
+					"\"${PODS_ROOT}/Headers/Public/React-bridging\"",
+					"\"${PODS_ROOT}/Headers/Public/React-callinvoker\"",
+					"\"${PODS_ROOT}/Headers/Public/React-cxxreact\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsi\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsiexecutor\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsinspector\"",
+					"\"${PODS_ROOT}/Headers/Public/React-logger\"",
+					"\"${PODS_ROOT}/Headers/Public/React-perflogger\"",
+					"\"${PODS_ROOT}/Headers/Public/React-runtimeexecutor\"",
+					"\"${PODS_ROOT}/Headers/Public/ReactCommon\"",
+					"\"${PODS_ROOT}/Headers/Public/SocketRocket\"",
+					"\"${PODS_ROOT}/Headers/Public/Yoga\"",
+					"\"${PODS_ROOT}/Headers/Public/YogaKit\"",
+					"\"${PODS_ROOT}/Headers/Public/fmt\"",
+					"\"${PODS_ROOT}/Headers/Public/glog\"",
+					"\"${PODS_ROOT}/Headers/Public/libevent\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-safe-area-context\"",
+					"\"$(PODS_ROOT)/DoubleConversion\"",
+					"\"$(PODS_ROOT)/boost\"",
+					"\"$(PODS_ROOT)/Headers/Private/React-Core\"",
+					"\"$(PODS_TARGET_SRCROOT)/include/\"",
+					"/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules",
+					"\"${SRCROOT}/WeJammin/Native/Cpp/Juce\"",
+				);
+				INFOPLIST_FILE = WeJammin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(PROJECT_DIR)/Native/Cpp/Juce",
+					"/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = WeJammin;
+				SWIFT_OBJC_BRIDGING_HEADER = "WeJammin-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D381AAB41EBC457EEBDE9335 /* Pods-WeJammin.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"COCOAPODS=1",
+					"_NDEBUG=1",
+					"NDEBUG=1",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"${PODS_ROOT}/Headers/Public\"",
+					"\"${PODS_ROOT}/Headers/Public/BVLinearGradient\"",
+					"\"${PODS_ROOT}/Headers/Public/CocoaAsyncSocket\"",
+					"\"${PODS_ROOT}/Headers/Public/DoubleConversion\"",
+					"\"${PODS_ROOT}/Headers/Public/FBLazyVector\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper-Fmt\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper-Folly\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper-PeerTalk\"",
+					"\"${PODS_ROOT}/Headers/Public/Flipper-RSocket\"",
+					"\"${PODS_ROOT}/Headers/Public/FlipperKit\"",
+					"\"${PODS_ROOT}/Headers/Public/RCT-Folly\"",
+					"\"${PODS_ROOT}/Headers/Public/RCTRequired\"",
+					"\"${PODS_ROOT}/Headers/Public/RCTTypeSafety\"",
+					"\"${PODS_ROOT}/Headers/Public/RNCAsyncStorage\"",
+					"\"${PODS_ROOT}/Headers/Public/RNSVG\"",
+					"\"${PODS_ROOT}/Headers/Public/RNScreens\"",
+					"\"${PODS_ROOT}/Headers/Public/RNVectorIcons\"",
+					"\"${PODS_ROOT}/Headers/Public/React-Codegen\"",
+					"\"${PODS_ROOT}/Headers/Public/React-Core\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTAnimation\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTBlob\"",
+					"\"${PODS_ROOT}/Headers/Public/React-RCTText\"",
+					"\"${PODS_ROOT}/Headers/Public/React-bridging\"",
+					"\"${PODS_ROOT}/Headers/Public/React-callinvoker\"",
+					"\"${PODS_ROOT}/Headers/Public/React-cxxreact\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsi\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsiexecutor\"",
+					"\"${PODS_ROOT}/Headers/Public/React-jsinspector\"",
+					"\"${PODS_ROOT}/Headers/Public/React-logger\"",
+					"\"${PODS_ROOT}/Headers/Public/React-perflogger\"",
+					"\"${PODS_ROOT}/Headers/Public/React-runtimeexecutor\"",
+					"\"${PODS_ROOT}/Headers/Public/ReactCommon\"",
+					"\"${PODS_ROOT}/Headers/Public/SocketRocket\"",
+					"\"${PODS_ROOT}/Headers/Public/Yoga\"",
+					"\"${PODS_ROOT}/Headers/Public/YogaKit\"",
+					"\"${PODS_ROOT}/Headers/Public/fmt\"",
+					"\"${PODS_ROOT}/Headers/Public/glog\"",
+					"\"${PODS_ROOT}/Headers/Public/libevent\"",
+					"\"${PODS_ROOT}/Headers/Public/react-native-safe-area-context\"",
+					"\"$(PODS_ROOT)/DoubleConversion\"",
+					"\"$(PODS_ROOT)/boost\"",
+					"\"$(PODS_ROOT)/Headers/Private/React-Core\"",
+					"\"$(PODS_TARGET_SRCROOT)/include/\"",
+					"/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules",
+					"\"${SRCROOT}/WeJammin/Native/Cpp/Juce\"",
+				);
+				INFOPLIST_FILE = WeJammin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(PROJECT_DIR)/Native/Cpp/Juce",
+					"/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = WeJammin;
+				SWIFT_OBJC_BRIDGING_HEADER = "WeJammin-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				USE_HERMES = false;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(SDKROOT)/usr/lib/swift",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				USE_HERMES = false;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "WeJamminTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E356F61AD99517003FC87E /* Debug */,
+				00E356F71AD99517003FC87E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "WeJammin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "WeJammin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

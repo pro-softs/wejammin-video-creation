@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="OlaxzJ" name="DemoAudioProject" projectType="library" useAppConfig="1"
+              addUsingNamespaceToJuceHeader="0" displaySplashScreen="1" jucerFormatVersion="1"
+              bundleIdentifier="com.pro.audioengine">
+  <MAINGROUP id="axTgw5" name="DemoAudioProject">
+    <GROUP id="{D40E4C25-4B2F-A7B0-ECAB-EEE1486DFEDB}" name="Mixer">
+      <FILE id="zDCZGz" name="PositionableResamplingAudioSource.cpp" compile="1"
+            resource="0" file="Source/Mixer/PositionableResamplingAudioSource.cpp"/>
+      <FILE id="Kh2pSp" name="PositionableResamplingAudioSource.h" compile="0"
+            resource="0" file="Source/Mixer/PositionableResamplingAudioSource.h"/>
+      <FILE id="hOWrYr" name="SequenceAudioSource.cpp" compile="1" resource="0"
+            file="Source/Mixer/SequenceAudioSource.cpp"/>
+      <FILE id="LQuUqA" name="SequenceAudioSource.h" compile="0" resource="0"
+            file="Source/Mixer/SequenceAudioSource.h"/>
+    </GROUP>
+    <GROUP id="{5D342A0E-02B8-59C2-2B7D-F84171C0316B}" name="Source">
+      <FILE id="JBMsLB" name="AudioLatencyDemo.h" compile="0" resource="0"
+            file="Source/AudioLatencyDemo.h"/>
+      <FILE id="Uce1Lk" name="AudioLatencyDemo.cpp" compile="1" resource="0"
+            file="Source/AudioLatencyDemo.cpp"/>
+      <FILE id="HYLAF4" name="MasterChain.cpp" compile="1" resource="0" file="Source/MasterChain.cpp"/>
+      <FILE id="Gq1SI3" name="MasterChain.h" compile="0" resource="0" file="Source/MasterChain.h"/>
+      <GROUP id="{11AAD950-7898-2C10-EF6B-D8CE8A2E99AA}" name="util">
+        <GROUP id="{6D06CE3F-632C-1A95-7791-421C466E185A}" name="include">
+          <FILE id="loH632" name="Constants.h" compile="0" resource="0" file="Source/util/include/Constants.h"/>
+          <FILE id="FdQYO1" name="SIMDMath.h" compile="0" resource="0" file="Source/util/include/SIMDMath.h"/>
+        </GROUP>
+      </GROUP>
+      <GROUP id="{B1F3F7D4-6E79-85D2-79BA-85785743F65E}" name="dsp">
+        <GROUP id="{6881CF55-1180-9F0E-A33D-045832B46423}" name="include">
+          <FILE id="dODPVt" name="CodebaseAlphaFx.h" compile="0" resource="0"
+                file="Source/dsp/include/CodebaseAlphaFx.h"/>
+          <FILE id="dsFhJO" name="Compressor.h" compile="0" resource="0" file="Source/dsp/include/Compressor.h"/>
+          <FILE id="vJa8lb" name="CrestFactor.h" compile="0" resource="0" file="Source/dsp/include/CrestFactor.h"/>
+          <FILE id="nVnHsy" name="Delay.h" compile="0" resource="0" file="Source/dsp/include/Delay.h"/>
+          <FILE id="pV3nMw" name="DelayLine.h" compile="0" resource="0" file="Source/dsp/include/DelayLine.h"/>
+          <FILE id="aXKjBg" name="EnvelopeFollower.h" compile="0" resource="0"
+                file="Source/dsp/include/EnvelopeFollower.h"/>
+          <FILE id="kQ08Wr" name="GainComputer.h" compile="0" resource="0" file="Source/dsp/include/GainComputer.h"/>
+          <FILE id="W3Ewv4" name="Identifiers.h" compile="0" resource="0" file="Source/dsp/include/Identifiers.h"/>
+          <FILE id="DtsyUC" name="LevelDetector.h" compile="0" resource="0" file="Source/dsp/include/LevelDetector.h"/>
+          <FILE id="QnfvcQ" name="LevelEnvelopeFollower.h" compile="0" resource="0"
+                file="Source/dsp/include/LevelEnvelopeFollower.h"/>
+          <FILE id="eMdwkZ" name="LookAhead.h" compile="0" resource="0" file="Source/dsp/include/LookAhead.h"/>
+          <FILE id="wQdnj1" name="SmoothingFilter.h" compile="0" resource="0"
+                file="Source/dsp/include/SmoothingFilter.h"/>
+          <FILE id="z9PZXm" name="StateVariableFilter.h" compile="0" resource="0"
+                file="Source/dsp/include/StateVariableFilter.h"/>
+        </GROUP>
+        <FILE id="lynyPp" name="Compressor.cpp" compile="1" resource="0" file="Source/dsp/Compressor.cpp"/>
+        <FILE id="NoAusr" name="CrestFactor.cpp" compile="1" resource="0" file="Source/dsp/CrestFactor.cpp"/>
+        <FILE id="fOqbGB" name="Delay.cpp" compile="1" resource="0" file="Source/dsp/Delay.cpp"/>
+        <FILE id="WOEdo8" name="DelayLine.cpp" compile="1" resource="0" file="Source/dsp/DelayLine.cpp"/>
+        <FILE id="htlkXN" name="EnvelopeFollower.cpp" compile="1" resource="0"
+              file="Source/dsp/EnvelopeFollower.cpp"/>
+        <FILE id="UF24DO" name="GainComputer.cpp" compile="1" resource="0"
+              file="Source/dsp/GainComputer.cpp"/>
+        <FILE id="bN3YrL" name="LevelDetector.cpp" compile="1" resource="0"
+              file="Source/dsp/LevelDetector.cpp"/>
+        <FILE id="sfLwkw" name="LevelEnvelopeFollower.cpp" compile="1" resource="0"
+              file="Source/dsp/LevelEnvelopeFollower.cpp"/>
+        <FILE id="C87TwK" name="LookAhead.cpp" compile="1" resource="0" file="Source/dsp/LookAhead.cpp"/>
+        <FILE id="PI7SmF" name="Reverb.cpp" compile="1" resource="0" file="Source/dsp/Reverb.cpp"/>
+        <FILE id="OA2Sk2" name="Reverb.h" compile="0" resource="0" file="Source/dsp/Reverb.h"/>
+        <FILE id="fO0Otr" name="SmoothingFilter.cpp" compile="1" resource="0"
+              file="Source/dsp/SmoothingFilter.cpp"/>
+        <FILE id="gfrENR" name="StateVariableFilter.cpp" compile="1" resource="0"
+              file="Source/dsp/StateVariableFilter.cpp"/>
+      </GROUP>
+      <GROUP id="{79920939-4C71-17A8-C818-6D2B9F609FF3}" name="SampleVoicePlayer">
+        <FILE id="hvIKdI" name="SamplePlayer.h" compile="0" resource="0" file="Source/SampleVoicePlayer/SamplePlayer.h"/>
+        <FILE id="HohrnB" name="SamplePlayer.cpp" compile="1" resource="0"
+              file="Source/SampleVoicePlayer/SamplePlayer.cpp"/>
+        <FILE id="czGna0" name="SampleVoicePlayer.h" compile="0" resource="0"
+              file="Source/SampleVoicePlayer/SampleVoicePlayer.h"/>
+      </GROUP>
+      <FILE id="mYLYvY" name="MetronomePlayer.h" compile="0" resource="0"
+            file="Source/MetronomePlayer.h"/>
+      <FILE id="tikpED" name="Metronome.cpp" compile="1" resource="0" file="Source/Metronome.cpp"/>
+      <FILE id="qFyyo4" name="Metronome.h" compile="0" resource="0" file="Source/Metronome.h"/>
+      <FILE id="U0nyKU" name="WeJamminProcessor.h" compile="0" resource="0"
+            file="Source/WeJamminProcessor.h"/>
+      <FILE id="XMDZBr" name="AudioRecorder.h" compile="0" resource="0" file="Source/AudioRecorder.h"/>
+      <FILE id="ETWhor" name="DemoAudioEngine.h" compile="0" resource="0"
+            file="Source/DemoAudioEngine.h"/>
+      <FILE id="FBZC2D" name="DemoAudioEngine.cpp" compile="1" resource="0"
+            file="Source/DemoAudioEngine.cpp"/>
+      <FILE id="TPtTzZ" name="AndroidBindings.cpp" compile="1" resource="0"
+            file="Source/AndroidBindings.cpp"/>
+    </GROUP>
+  </MAINGROUP>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_USE_MP3AUDIOFORMAT="1"
+               JUCE_USE_ANDROID_OPENSLES="0" JUCE_USE_ANDROID_OBOE="1" JUCE_USE_OBOE_STABILIZED_CALLBACK="1"/>
+  <EXPORTFORMATS>
+    <ANDROIDSTUDIO targetFolder="Builds/Android" extraLinkerFlags="-Wl,--no-undefined"
+                   extraCompilerFlags="-fvisibility=hidden">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="DemoAudioProject"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="DemoAudioProject"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="JUCE/modules"/>
+      </MODULEPATHS>
+    </ANDROIDSTUDIO>
+    <XCODE_IPHONE targetFolder="Builds/iOS">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" iosDeploymentTarget="13.4" iosCompatibility="13.4"/>
+        <CONFIGURATION isDebug="0" name="Release"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="/Users/progupta/Documents/projects/wejammin/wejammin-app/wejammin-app/DemoAudioEngine/JUCE/modules"/>
+      </MODULEPATHS>
+    </XCODE_IPHONE>
+  </EXPORTFORMATS>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+</JUCERPROJECT>
